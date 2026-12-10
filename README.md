@@ -44,7 +44,7 @@ $$\frac{\partial^2 M}{\partial x^2} + \gamma \frac{\partial^2 M}{\partial y^2} +
 * **CB3 – Cara lateral expuesta al aire ($x = W/2$, Robin):** $`-D_x(M)\left.\frac{\partial M}{\partial x}\right|_{x=W/2} = h_x\big(M(W/2, y) - M_{eq}\big)`$, con $`h_x = 9.71 \times 10^{-4}\ \text{m/s}`$
 * **CB4 – Cara superior expuesta al aire ($y = H$, Robin):** $`-D_y(M)\left.\frac{\partial M}{\partial y}\right|_{y=H} = h_y\big(M(x, H) - M_{eq}\big)`$, con $`h_y = 7.32 \times 10^{-4}\ \text{m/s}`$
 
-En las condiciones convectivas, $M_b$ representa la humedad superficial desconocida que se resuelve iterativamente, mientras que la temperatura y humedad relativa del ambiente ingresan a través de $`M_{eq}(T, HR)`$ (calculada mediante la isoterma de Hailwood-Horrobin(FPL, 2021)), oscilando entre $13.5\%$ b.s. en enero y $19.3\%$ b.s. en junio para Temuco.
+En las condiciones convectivas, $M_b$ representa la humedad superficial desconocida que se resuelve iterativamente, mientras que la temperatura y humedad relativa del ambiente ingresan a través de $`M_{eq}(T, HR)`$ (calculada mediante la isoterma de Hailwood-Horrobin (FPL, 2021)), oscilando entre $13.5\%$ b.s. en enero y $19.3\%$ b.s. en junio para Temuco.
 
 ---
 
