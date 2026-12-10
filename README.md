@@ -22,7 +22,7 @@ Se analiza la sección transversal de un bloque rectangular de madera de ancho $
 
 $$x \in [0, W/2], \qquad y \in [0, H]$$
 
-![Diagrama del Bloque y Dominio de Simulación](Figuras/diagrama bloque.png)
+![Diagrama del Bloque y Dominio de Simulación](Figuras/diagrama_bloque.jpeg)
 
 ### Supuestos Principales
 1. **Transporte exclusivo de masa (proceso isotérmico):** Dado que el número de Lewis para la madera es $Le = \alpha / D \gg 1$, la transferencia de calor alcanza el equilibrio térmico mucho más rápido que la difusión de humedad, permitiendo desacoplar el balance de energía.
@@ -111,9 +111,9 @@ El notebook genera perfiles 2-D completos del bloque (reflejados por simetría),
 ## 6. Estructura del Repositorio e Instrucciones de Ejecución
 
 ```text
-├── modelo_final-v2.ipynb      # Notebook principal con el solver SOR, validación y gráficos
-├── figuras/                   # Diagramas y gráficos generados para el informe y presentación
-│   └── diagrama_bloque.png    # Esquema del dominio físico, condiciones de borde y malla SOR
+├── Difusión 2-D de Leña Eucaliptus Nitens.ipynb      # Notebook principal con el solver SOR, validación y gráficos
+├── Figuras/                   # Diagramas y gráficos generados para el informe y presentación
+│   └── diagrama_bloque.jpeg    # Esquema del dominio físico, condiciones de borde y malla SOR
 └── README.md                  # Documentación general del proyecto
 ```
 
