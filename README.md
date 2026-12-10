@@ -143,3 +143,4 @@ pip install numpy matplotlib pandas jupyter
 2. Da Silva, W. P., et al. (2015). *One-dimensional numerical solution of the diffusion equation to describe wood drying: comparison with two- and three-dimensional solutions*. Journal of Wood Science, 61, 364–371.
 3. Ministerio del Medio Ambiente (2015 / 2025). *Plan de Descontaminación Atmosférica por MP2,5 para las comunas de Temuco y Padre Las Casas (D.S. N° 8)* y *Plan Operacional GEC*.
 4. Centro de Ciencia del Clima y la Resiliencia (CR2) & SERNAC (2018–2026). *Mercado de la leña y calidad del aire en Chile*.
+5. Forest Products Laboratory. (2021). Wood Handbook—Wood as an Engineering Material (General Technical Report FPL-GTR-282). U.S. Department of Agriculture, Forest Service.
