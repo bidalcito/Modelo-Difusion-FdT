@@ -22,7 +22,8 @@ Se analiza la sección transversal de un bloque rectangular de madera de ancho $
 
 $$x \in [0, W/2], \qquad y \in [0, H]$$
 
-<img width="2720" height="1530" alt="diagrama_bloque" src="https://github.com/user-attachments/assets/40faa3d9-54a0-473f-926e-4ea226cfcc2f" />
+<img width="1029" height="994" alt="diagrama_bloque" src="https://github.com/user-attachments/assets/ca551c6e-a75a-4071-90ee-ae0612893e53" />
+
 
 ### Supuestos Principales
 1. **Transporte exclusivo de masa (proceso isotérmico):** En medios porosos higroscópicos se emplea el **número de Lewis efectivo** ($`Le_{\text{eff}} = \alpha_{\text{eff}} / D_{\text{eff}}`$) como criterio de orden de magnitud para comparar las escalas de tiempo térmicas y másicas. Considerando $\alpha_{\text{eff}} \approx 1.6 \times 10^{-7}\ \text{m}^2/\text{s}$ y las difusividades másicas efectivas de *Eucalyptus nitens* ($`D_{\text{eff}} \in [1.11;\, 4.46] \times 10^{-10}\ \text{m}^2/\text{s}`$), resulta $`Le_{\text{eff}} \in [358;\, 1445] \gg 1`$. Esto indica que el equilibrio térmico interno se alcanza órdenes de magnitud más rápido que el equilibrio de humedad, permitiendo desacoplar el balance de energía y restringir el modelo al transporte de masa. La temperatura ambiente ($T$) actúa indirectamente fijando la humedad de equilibrio superficial $`M_{eq}(T, HR)`$, omitiendo como limitación el enfriamiento evaporativo local en la superficie.
