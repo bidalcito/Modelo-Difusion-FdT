@@ -26,7 +26,7 @@ Se analiza la sección transversal de un bloque rectangular de madera de ancho $
 
 $$x \in [0, W/2], \qquad y \in [0, H]$$
 
-<img width="2720" height="1530" alt="diagrama_bloque" src="https://github.com/user-attachments/assets/40faa3d9-54a0-473f-926e-4ea226cfcc2f" />
+<img width="1029" height="994" alt="diagrama_bloque" src="https://github.com/user-attachments/assets/90a24936-075b-4647-a78f-619e0c37f769" />
 
 ### Supuestos Principales
 1. **Transporte exclusivo de masa (proceso isotérmico):** En medios porosos higroscópicos se emplea el número de Lewis efectivo ($`Le_{\text{eff}} = \alpha_{\text{eff}} / D_{\text{eff}}`$) como criterio de orden de magnitud. Con $`\alpha_{\text{eff}} \approx 1.6 \times 10^{-7}\ \text{m}^2/\text{s}`$ [10] y $`D_{\text{eff}} \in [1.1;\, 4.5] \times 10^{-10}\ \text{m}^2/\text{s}`$ [8], se obtiene $`Le_{\text{eff}} \in [358;\, 1445] \gg 1`$, lo que indica que el equilibrio térmico se alcanza órdenes de magnitud más rápido que el de humedad. La temperatura ambiente ingresa indirectamente al modelo determinando $`M_{eq}(T, HR)`$ [10].
