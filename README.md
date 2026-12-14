@@ -16,7 +16,7 @@ La leña es el principal combustible residencial en el centro-sur de Chile, con 
 Este proyecto modela numéricamente en **2-D estacionario** la sección transversal de un trozo de ***Eucalyptus nitens*** (especie predominante en la oferta certificada del sur de Chile [4]) apoyado directamente sobre suelo húmedo bajo las condiciones climáticas de Temuco [11]. El objetivo es cuantificar el impacto real del mal acopio sobre el cumplimiento de la norma NCh 2907 y comparar estrategias domiciliarias (intemperie, invernadero y base protegida) para entregar criterios cuantitativos de almacenamiento.
 
 ### Declaración de Uso de Inteligencia Artificial
-Durante el desarrollo de este proyecto se utilizó una herramienta de inteligencia artificial generativa como apoyo para la estructuración y vectorización del código en Python (algoritmo SOR *Red-Black* en NumPy), la verificación de derivaciones algebraicas, la generación del diagrama esquemático del bloque y la revisión de redacción de la documentación. Todos los parámetros físicos, supuestos, resultados numéricos y análisis fueron revisados, ejecutados y validados por los autores.
+Durante el desarrollo de este proyecto se utilizó una herramienta de inteligencia artificial generativa, específicamente Gemini Neon y Claude Opus, como apoyo para la estructuración y vectorización del código en Python (algoritmo SOR *Red-Black* en NumPy), la verificación de derivaciones algebraicas, la generación del diagrama esquemático del bloque y la revisión de redacción de la documentación. Todos los parámetros físicos, supuestos, resultados numéricos y análisis fueron revisados, ejecutados y validados por nosotros.
 
 ---
 
